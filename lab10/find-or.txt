@@ -1,0 +1,9 @@
+/usr/bin/
+/usr/bin/python3.10-config
+/usr/bin/python3-config
+/usr/bin/python3-futurize
+/usr/bin/x86_64-linux-gnu-python3.10-config
+/usr/bin/python3.10
+/usr/bin/python3-pasteurize
+/usr/bin/x86_64-linux-gnu-python3-config
+/usr/bin/python3
