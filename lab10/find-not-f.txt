@@ -1,0 +1,3 @@
+find-demo/dane/
+find-demo/dane/link.dat
+find-demo/dane/podkatalog
